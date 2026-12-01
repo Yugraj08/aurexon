@@ -27,7 +27,7 @@ npm run build
 npm run preview
 ```
 
-## Environment Variables
+## Environment Variables Used
 
 Copy `.env.example` to `.env` and configure optionally:
 
