@@ -10,7 +10,7 @@ Production web platform for **Aurexon Technologies**, engineered with React 18, 
 - **Headless CMS Layer:** Typed JSON collections under `src/cms/collections/` queried via `src/cms/repository.ts`.
 - **Interactive Drawers:** Slide-over `ContentReaderDrawer` (Blueprints & Insights) and 3-step `DiagnosticDrawer` wired to `src/lib/leadService.ts`.
 
-## Local Development
+## Local Development npm
 
 ```bash
 npm install
