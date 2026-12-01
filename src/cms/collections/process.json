@@ -1,0 +1,86 @@
+[
+  {
+    "step": "01",
+    "title": "Funnel & Ops Audit",
+    "subtitle": "Forensic Telemetry & Bottleneck Mapping",
+    "duration": "Week 01",
+    "focus": "We audit your ad accounts, landing page Core Web Vitals, tracking accuracy, and internal ERP/CRM handoffs to expose exact revenue leaks.",
+    "deliverables": [
+      "Paid media & CAPI signal integrity scorecard",
+      "Web conversion friction & Lighthouse bottleneck audit",
+      "ERP/CRM workflow latency & manual labor map"
+    ],
+    "telemetryMetric": "100% Stack Visibility",
+    "systemCheckpoint": "GATE_01 // Diagnostic Architecture Sign-Off"
+  },
+  {
+    "step": "02",
+    "title": "System & UX Architecture",
+    "subtitle": "Data Models, Attribution & Wireframes",
+    "duration": "Week 02",
+    "focus": "Before writing production code or launching ads, we design the unified data schema connecting acquisition touchpoints directly to ERP entities.",
+    "deliverables": [
+      "End-to-end event schema & webhook payload contracts",
+      "Information architecture & editorial UX wireframes",
+      "ERP module specification & role-permission matrix"
+    ],
+    "telemetryMetric": "Zero Schema Drift",
+    "systemCheckpoint": "GATE_02 // Technical Blueprint Approval"
+  },
+  {
+    "step": "03",
+    "title": "High-Contrast Prototyping",
+    "subtitle": "Interactive UI & Motion Craft Validation",
+    "duration": "Week 03",
+    "focus": "We build interactive prototypes demonstrating your conversion flows, WebGL visual depth, and diagnostic calculators in a live staging link.",
+    "deliverables": [
+      "Interactive React component staging environment",
+      "GSAP motion choreography & 60fps mobile validation",
+      "Ad creative matrix & copy hierarchy approval"
+    ],
+    "telemetryMetric": "60fps Interaction Target",
+    "systemCheckpoint": "GATE_03 // Visual & Flow Validation"
+  },
+  {
+    "step": "04",
+    "title": "Full-Stack Web & ERP Build",
+    "subtitle": "Parallel Engineering Sprints",
+    "duration": "Weeks 04–06",
+    "focus": "Frontend, webhook middleware, and ERP workflows ship in synchronized sprints—eliminating the disconnect between agency web devs and ops engineers.",
+    "deliverables": [
+      "Production React/TypeScript web platform & AEO schema",
+      "Custom ERP setup, automated ledgers & inventory rules",
+      "Idempotent Ad-to-CRM-to-ERP webhook connectors"
+    ],
+    "telemetryMetric": "99/100 Performance Floor",
+    "systemCheckpoint": "GATE_04 // End-to-End Integration Test"
+  },
+  {
+    "step": "05",
+    "title": "Campaign & Tracking Launch",
+    "subtitle": "Server-Side Attribution & Live Traffic",
+    "duration": "Week 07",
+    "focus": "We deploy LinkedIn ABM and Meta CAPI campaigns with verified server-side conversion feedback loops straight from live ERP revenue events.",
+    "deliverables": [
+      "Verified Meta CAPI & LinkedIn Insight server pipelines",
+      "Initial paid acquisition cohort rollout",
+      "Real-time Slack/ERP deal routing & SLA alerts"
+    ],
+    "telemetryMetric": "<240ms Event Sync",
+    "systemCheckpoint": "GATE_05 // Production Cutover"
+  },
+  {
+    "step": "06",
+    "title": "QA, Telemetry & Scale",
+    "subtitle": "Continuous Compounding Governance",
+    "duration": "Ongoing",
+    "focus": "Once live, our pod monitors conversion telemetry, rotates creative winners, optimizes CAC payback, and automates emerging operational bottlenecks.",
+    "deliverables": [
+      "Bi-weekly conversion rate & ROAS optimization sprints",
+      "Automated ERP reconciliation & uptime monitoring",
+      "Executive revenue-to-margin attribution reporting"
+    ],
+    "telemetryMetric": "Compounding ROAS",
+    "systemCheckpoint": "GATE_06 // Autonomous Growth Loop"
+  }
+]

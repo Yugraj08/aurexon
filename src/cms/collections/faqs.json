@@ -1,0 +1,98 @@
+[
+  {
+    "id": "faq-01",
+    "index": "01",
+    "category": "Architecture",
+    "question": "Why unify Paid Media, Web Engineering, and ERP under one engineering team?",
+    "answer": "When separate agencies run ads, build websites, and manage internal ERP systems, attribution breaks at every handoff. Paid media optimizes for cheap clicks instead of closed ERP revenue, while web teams ship bloated templates that leak ad spend.",
+    "details": [
+      "Single schema from ad impression to paid ERP invoice.",
+      "Zero blame-shifting between marketing strategists and backend engineers.",
+      "Offline conversion revenue feeds directly back into LinkedIn and Meta bidding."
+    ]
+  },
+  {
+    "id": "faq-02",
+    "index": "02",
+    "category": "ERP & Security",
+    "question": "Which ERP platforms do you deploy and integrate with?",
+    "answer": "We specialize in modular, API-first ERP ecosystems including Odoo Enterprise/Community, ERPNext (Frappe), and custom PostgreSQL/Node operational cores—as well as bridging existing NetSuite, Zoho, or Tally environments via hardened webhooks.",
+    "details": [
+      "Role-based access control (RBAC) and encrypted audit logs.",
+      "Idempotent webhook queues preventing duplicate orders or invoices.",
+      "Zero vendor lock-in: you retain 100% ownership of source code and database schemas."
+    ]
+  },
+  {
+    "id": "faq-03",
+    "index": "03",
+    "category": "Growth & Attribution",
+    "question": "How do you prevent attribution loss on Meta Ads and LinkedIn?",
+    "answer": "Browser pixels lose 20–40% of conversion signals due to iOS privacy constraints and ad blockers. We deploy first-party Server-Side Google Tag Manager and direct Meta Conversions API (CAPI) / LinkedIn Conversions API pipelines synced with CRM deal outcomes.",
+    "details": [
+      "Deterministic event_id deduplication for 9.0+ Event Match Quality.",
+      "First-party subdomain tracking routed through edge workers.",
+      "True MER and contribution-margin reporting rather than inflated platform ROAS."
+    ]
+  },
+  {
+    "id": "faq-04",
+    "index": "04",
+    "category": "Architecture",
+    "question": "Do WebGL and GSAP animations slow down mobile conversion performance?",
+    "answer": "Only when implemented carelessly with heavy 3D bundles. Our WebGL shaders run in raw GLSL under 10KB with zero Three.js overhead, while GSAP restricts motion strictly to GPU-composited transforms and automatically degrades for prefers-reduced-motion.",
+    "details": [
+      "Target 99/100 Lighthouse Performance across mobile and desktop.",
+      "Automatic frame-rate throttling and full WebGL resource disposal on unmount.",
+      "Zero Cumulative Layout Shift (CLS = 0) via font-sync and explicit dimensions."
+    ]
+  },
+  {
+    "id": "faq-05",
+    "index": "05",
+    "category": "Architecture",
+    "question": "What is Technical AEO (Answer Engine Optimization) and why build it now?",
+    "answer": "Buyers increasingly evaluate B2B vendors and D2C products through AI search assistants (ChatGPT, Perplexity, Gemini) alongside traditional search. Technical AEO structures your site with verified JSON-LD schemas, clean semantic HTML, and citeable benchmark data.",
+    "details": [
+      "Dynamic Organization, Product, Service, and FAQPage JSON-LD graphs.",
+      "Sub-second edge HTML delivery for effortless crawler ingestion.",
+      "High-authority entity relationships linking your brand to specific problem domains."
+    ]
+  },
+  {
+    "id": "faq-06",
+    "index": "06",
+    "category": "Engagement",
+    "question": "How fast can Aurexon take a system from diagnostic audit to live launch?",
+    "answer": "Focused web + tracking deployments launch in 3–5 weeks. Full Revenue & Operations engagements combining paid acquisition, custom web engineering, and ERP automation go live in 6–8 weeks via parallel engineering sprints.",
+    "details": [
+      "Week 1 delivers a complete forensic audit and architecture blueprint.",
+      "Weekly staging deployments so your leadership approves real progress, not slide decks.",
+      "Phased cutovers ensure zero downtime to existing sales or warehouse operations."
+    ]
+  },
+  {
+    "id": "faq-07",
+    "index": "07",
+    "category": "ERP & Security",
+    "question": "Can you integrate our existing CRM (HubSpot, Salesforce, Pipedrive) without replacing it?",
+    "answer": "Yes. You do not need to rip out working sales tools. We build resilient middleware synchronizing leads, deal stages, and custom properties between your CRM, ad platforms, and back-office ERP in under 250 milliseconds.",
+    "details": [
+      "Custom field mapping and automated conflict resolution.",
+      "Dead-letter retry queues with Slack alerts if an upstream API rate-limits.",
+      "Clean historical backfill so reporting stays continuous."
+    ]
+  },
+  {
+    "id": "faq-08",
+    "index": "08",
+    "category": "Engagement",
+    "question": "What happens after launch—do you offer ongoing retainers or one-time builds?",
+    "answer": "Both models are supported. Clients may engage Aurexon for a fixed-scope architectural build with full internal handover documentation, or retain a dedicated Growth & Tech Ops pod for continuous ROAS scaling, CRO, and ERP evolution.",
+    "details": [
+      "Transparent sprint deliverables with zero hidden agency markups.",
+      "Complete Git repository, CI/CD, and runbook ownership.",
+      "SLA-backed response times across Vadodara, Dubai, London, and New York hubs."
+    ]
+  }
+]

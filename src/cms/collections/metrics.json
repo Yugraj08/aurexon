@@ -1,0 +1,66 @@
+{
+  "kpis": [
+    {
+      "id": "kpi-roas",
+      "index": "01",
+      "numericTarget": 3.4,
+      "decimals": 1,
+      "suffix": "x",
+      "title": "Average Paid ROAS",
+      "description": "Verified return across B2B LinkedIn demand generation and Meta CAPI acquisition cohorts."
+    },
+    {
+      "id": "kpi-lighthouse",
+      "index": "02",
+      "numericTarget": 99,
+      "decimals": 0,
+      "suffix": "/100",
+      "title": "Core Web Vitals Standard",
+      "description": "Sub-second custom web engineering benchmark protecting every paid click from bounce drag."
+    },
+    {
+      "id": "kpi-hours",
+      "index": "03",
+      "numericTarget": 45,
+      "decimals": 0,
+      "suffix": "+ hrs",
+      "title": "Monthly Manual Ops Saved",
+      "description": "Back-office invoicing, stock updates, and CRM handoffs eliminated via ERP automation."
+    },
+    {
+      "id": "kpi-sync",
+      "index": "04",
+      "numericTarget": 100,
+      "decimals": 0,
+      "suffix": "%",
+      "title": "Real-Time Pipeline Sync",
+      "description": "Idempotent webhook telemetry from ad lead capture straight into live ERP deal stages."
+    }
+  ],
+  "differentiators": [
+    {
+      "index": "01",
+      "code": "ZERO_HANDOFF",
+      "title": "No Siloed Agency Handoffs",
+      "problemEliminated": "Eliminates friction between media buyers, web devs & ERP consultants",
+      "description": "One integrated pod owns your entire pipeline—from LinkedIn and Meta creative testing down to TypeScript web code and PostgreSQL ERP workflows.",
+      "proofBadge": "UNIFIED POD SLA"
+    },
+    {
+      "index": "02",
+      "code": "SCALE_READY",
+      "title": "Engineered for Margin, Not Vanity Clicks",
+      "problemEliminated": "Eliminates unattributed ad spend & broken spreadsheet bottlenecks",
+      "description": "Every paid campaign receives closed-loop revenue feedback from your ERP ledger, scaling only cohorts that produce verified net contribution margin.",
+      "proofBadge": "CAPI + ERP LEDGER"
+    },
+    {
+      "index": "03",
+      "code": "OPERATOR_FIRST",
+      "title": "Built for Operators to Command",
+      "problemEliminated": "Eliminates brittle black-box systems your internal team cannot run",
+      "description": "We ship clean CMS collections, self-documenting ERP approval flows, and executive telemetry so your operators scale effortlessly after launch.",
+      "proofBadge": "100% CODE OWNERSHIP"
+    }
+  ]
+}

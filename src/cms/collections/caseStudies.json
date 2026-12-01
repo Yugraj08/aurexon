@@ -1,0 +1,144 @@
+[
+  {
+    "id": "bp-kinetix",
+    "slug": "kinetix-industrial-b2b-pipeline",
+    "index": "01",
+    "clientCode": "KINETIX-IND // B2B MANUFACTURING",
+    "industry": "Precision Industrial Supply",
+    "headlineMetric": "3.8x",
+    "headlineMetricLabel": "Qualified RFQ Pipeline in 90 Days",
+    "title": "LinkedIn ABM & Interactive Quote Portal Wired to Multi-Plant ERP",
+    "overview": "Engineered a unified B2B demand engine connecting targeted LinkedIn procurement campaigns with a custom specification calculator that auto-generates live ERP quotations.",
+    "bottleneck": "Procurement leads waited 48+ hours for manual PDF quotes compiled across disconnected Excel sheets, losing 60% of high-intent buyers to faster competitors.",
+    "architectureSolution": "Deployed a TypeScript specification configurator linked to real-time ERP bill-of-materials pricing, backed by LinkedIn account-based campaigns and instant CRM-to-ERP quote webhooks.",
+    "outcomes": [
+      { "metric": "3.8x", "description": "Increase in sales-qualified RFQs within one quarter" },
+      { "metric": "94 sec", "description": "Quote turnaround reduced from 48 hours to automated PDF" },
+      { "metric": "100%", "description": "Attribution visibility from LinkedIn ad click to paid invoice" }
+    ],
+    "diagramId": "growth-pipeline",
+    "tags": ["LinkedIn ABM", "Quote Configurator", "ERPNext Sync"],
+    "deepDiveSections": [
+      {
+        "heading": "Acquisition & Intent Calibration",
+        "body": "Segmented 1,400 target manufacturing accounts by plant capacity and buyer seniority on LinkedIn. Replaced generic lead-gen forms with interactive technical spec benchmarks driving directly into the custom portal."
+      },
+      {
+        "heading": "Zero-Latency ERP Quotation Bridge",
+        "body": "Built an idempotent webhook bridge querying live raw material costs and plant lead times from the client's ERP, returning bound PDF estimates in under two minutes while logging every opportunity for sales reps."
+      }
+    ]
+  },
+  {
+    "id": "bp-verve",
+    "slug": "verve-botanics-d2c-stack",
+    "index": "02",
+    "clientCode": "VERVE-D2C // HIGH-VELOCITY COMMERCE",
+    "industry": "Direct-to-Consumer Skincare",
+    "headlineMetric": "4.2x",
+    "headlineMetricLabel": "Blended Meta ROAS with Zero Stockouts",
+    "title": "Meta CAPI Growth Engine + Sub-Second Headless Storefront & Warehouse ERP",
+    "overview": "Rebuilt a sluggish legacy storefront into an edge-rendered React conversion architecture synchronized with Meta Conversions API and multi-node warehouse fulfillment.",
+    "bottleneck": "3.9s mobile load times burned Meta ad spend, while oversold SKUs during flash drops triggered refund spikes and manual inventory reconciliation across three hubs.",
+    "architectureSolution": "Engineered an interactive regimen quiz storefront achieving 99/100 Lighthouse performance, integrated server-side Meta CAPI deduplication, and wired checkout events into an atomic ERP stock ledger.",
+    "outcomes": [
+      { "metric": "4.2x", "description": "Sustained blended ROAS at 2.6x higher daily ad spend" },
+      { "metric": "0.4s", "description": "Median mobile interaction latency across product funnels" },
+      { "metric": "58 hrs", "description": "Monthly warehouse reconciliation labor eliminated" }
+    ],
+    "diagramId": "erp-sync",
+    "tags": ["Meta CAPI", "Headless Storefront", "Odoo Inventory"],
+    "deepDiveSections": [
+      {
+        "heading": "Server-Side Signal Integrity",
+        "body": "Implemented dual browser-and-server Meta CAPI event streaming with deterministic event_id deduplication, raising Event Match Quality from 5.8 to 9.3 and unlocking lower CPMs on Advantage+ cohorts."
+      },
+      {
+        "heading": "Atomic Inventory Locking",
+        "body": "Each checkout initiation reserves SKU units in the central ERP for 10 minutes via Redis-backed locks, routing confirmed orders directly to the nearest regional warehouse dispatch queue."
+      }
+    ]
+  },
+  {
+    "id": "bp-strata",
+    "slug": "strata-finops-interactive-portal",
+    "index": "03",
+    "clientCode": "STRATA-FIN // B2B SAAS PLATFORM",
+    "industry": "Enterprise Treasury Software",
+    "headlineMetric": "+41%",
+    "headlineMetricLabel": "Demo-to-Close Conversion Velocity",
+    "title": "Interactive Product Sandbox & Technical AEO Engine for Enterprise FinOps",
+    "overview": "Replaced static SaaS marketing pages with an interactive telemetry sandbox and schema-rich Answer Engine Optimization (AEO) hub capturing organic and AI-assisted enterprise evaluations.",
+    "bottleneck": "Enterprise CFOs bounced before booking calls because static screenshots failed to demonstrate multi-currency cashflow modeling or security compliance depth.",
+    "architectureSolution": "Architected an interactive client-side cashflow simulation sandbox paired with deep JSON-LD AEO documentation hubs and bi-directional HubSpot-to-billing ERP provisioning.",
+    "outcomes": [
+      { "metric": "+41%", "description": "Lift in enterprise demo-to-close rate from sandbox users" },
+      { "metric": "99/100", "description": "Core Web Vitals score across 120+ technical AEO landing routes" },
+      { "metric": "3.1x", "description": "Increase in non-branded organic & AI-citation pipeline" }
+    ],
+    "diagramId": "headless-web",
+    "tags": ["Interactive Sandbox", "Technical AEO", "HubSpot Telemetry"],
+    "deepDiveSections": [
+      {
+        "heading": "Self-Serve Interactive Proof",
+        "body": "Built a sandboxed React calculation engine pre-loaded with anonymized treasury datasets so CFO teams could stress-test FX exposure scenarios before ever speaking with an account executive."
+      },
+      {
+        "heading": "AEO Schema Architecture",
+        "body": "Structured product documentation, compliance specs, and comparison tables using nested JSON-LD graphs, capturing top citations across search snippets and enterprise AI assistants."
+      }
+    ]
+  },
+  {
+    "id": "bp-meridian",
+    "slug": "meridian-omnibus-growth",
+    "index": "04",
+    "clientCode": "MERIDIAN-MED // HEALTHCARE NETWORK",
+    "industry": "Multi-City Diagnostic Clinics",
+    "headlineMetric": "-44%",
+    "headlineMetricLabel": "Patient Acquisition Cost Across 14 Hubs",
+    "title": "Hyper-Local Meta & Search Funnel Connected to Automated Clinic ERP Scheduling",
+    "overview": "Unified regional paid acquisition across Instagram, Meta, and Search with real-time slot availability inside each clinic's internal ERP scheduling ledger.",
+    "bottleneck": "Paid campaigns routed patients to generic contact forms with zero slot visibility, causing 35% drop-off during manual callback scheduling.",
+    "architectureSolution": "Developed a geo-aware booking portal querying live clinician availability from the ERP, feeding confirmed bookings and offline conversion values back into Meta and Google Ads.",
+    "outcomes": [
+      { "metric": "-44%", "description": "Reduction in cost per completed diagnostic appointment" },
+      { "metric": "89%", "description": "Self-serve booking completion without call-center intervention" },
+      { "metric": "14 Hubs", "description": "Real-time slot & billing synchronization across cities" }
+    ],
+    "diagramId": "omnichannel",
+    "tags": ["Hyper-Local Ads", "Booking Portal", "Offline Conversions"],
+    "deepDiveSections": [
+      {
+        "heading": "Offline Revenue Feedback Loops",
+        "body": "Once a patient completes an appointment and invoice inside the clinic ERP, hashed revenue values stream back to ad networks, training bidding algorithms on actual LTV rather than top-of-funnel clicks."
+      }
+    ]
+  },
+  {
+    "id": "bp-apex",
+    "slug": "apex-logistics-erp-automation",
+    "index": "05",
+    "clientCode": "APEX-FREIGHT // SUPPLY CHAIN OPS",
+    "industry": "Cross-Border Freight & Logistics",
+    "headlineMetric": "62 hrs",
+    "headlineMetricLabel": "Weekly Ops Automated Across Billing & Dispatch",
+    "title": "Real-Time Client Freight Portal & Event-Driven ERP Billing Automation",
+    "overview": "Engineered a unified shipper portal and event-driven ERP automation layer eliminating manual customs invoicing, shipment status chasing, and sales pipeline lag.",
+    "bottleneck": "Account managers spent 3+ hours daily copying shipment manifests between freight trackers, email threads, and accounting software.",
+    "architectureSolution": "Built a custom React shipper portal backed by an event-driven webhook queue synchronizing customs milestones, automated tax invoices, and LinkedIn lead intake in real time.",
+    "outcomes": [
+      { "metric": "62 hrs", "description": "Weekly manual back-office reconciliation saved" },
+      { "metric": "100%", "description": "Automated invoice generation upon proof-of-delivery trigger" },
+      { "metric": "2.9x", "description": "Faster enterprise shipper onboarding cycle" }
+    ],
+    "diagramId": "realtime-data",
+    "tags": ["Client Portal", "Event Webhooks", "Automated Invoicing"],
+    "deepDiveSections": [
+      {
+        "heading": "Event-Driven Dispatch Ledger",
+        "body": "Replaced batch CSV imports with signed webhook listeners that validate carrier milestones, generate compliant multi-currency invoices inside the ERP, and push live tracking links to the client portal."
+      }
+    ]
+  }
+]

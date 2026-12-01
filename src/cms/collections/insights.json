@@ -1,0 +1,95 @@
+[
+  {
+    "id": "insight-01",
+    "slug": "eliminating-the-ad-to-erp-attribution-gap",
+    "index": "01",
+    "tag": "SYSTEMS ARCHITECTURE",
+    "title": "Eliminating the Ad-to-ERP Attribution Gap in B2B & D2C Pipelines",
+    "abstract": "Why optimizing paid media around browser-side form fills destroys contribution margin—and how server-side ERP webhooks restore true unit economics.",
+    "readTime": "6 MIN READ",
+    "date": "2026-11-12",
+    "authors": ["Aurexon Systems Lab"],
+    "sections": [
+      {
+        "heading": "The Illusion of Top-of-Funnel ROAS",
+        "paragraphs": [
+          "Most growth teams optimize Meta and LinkedIn campaigns using browser-side events fired seconds after a lead submits a form or initiates checkout. Yet in complex B2B sales and high-velocity D2C commerce, up to 38% of recorded conversions never translate into net collected revenue due to unqualified prospects, canceled orders, or fulfillment bottlenecks.",
+          "When ad algorithms train on unverified top-of-funnel signals, customer acquisition cost (CAC) drifts upward every quarter while finance teams struggle to reconcile marketing dashboards with actual ERP ledger totals."
+        ]
+      },
+      {
+        "heading": "Closing the Loop via Deterministic Webhooks",
+        "paragraphs": [
+          "At Aurexon, every landing experience captures first-party click identifiers (gclid, fbc, li_fat_id) into encrypted session storage and passes them alongside the lead payload into the ERP. When an invoice clears or a deal hits Closed-Won, an outbound webhook posts the true net margin back to Meta CAPI and LinkedIn Conversions API.",
+          "Within 21 days of feeding real ERP margin back into ad bidding, clients consistently observe higher lead quality and predictable CAC payback."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "insight-02",
+    "slug": "engineering-60fps-webgl-without-sacrificing-cwv",
+    "index": "02",
+    "tag": "WEB ENGINEERING",
+    "title": "Engineering 60fps GLSL Shaders Without Compromising Core Web Vitals",
+    "abstract": "How raw fragment shaders under 10KB outperform heavy 3D scene graphs while delivering high-contrast editorial depth and 99/100 Lighthouse scores.",
+    "readTime": "5 MIN READ",
+    "date": "2026-10-28",
+    "authors": ["Aurexon Frontend Guild"],
+    "sections": [
+      {
+        "heading": "Why Generic 3D Libraries Hurt Conversion",
+        "paragraphs": [
+          "Loading multi-megabyte 3D libraries to render an atmospheric hero background stalls main-thread hydration on mobile devices. Every 500ms of Interaction to Next Paint (INP) delay measurably drops paid landing page conversion rates.",
+          "Instead of shipping an entire scene graph runtime, rendering a screen-space quad with a hand-tuned Fractional Brownian Motion (fBm) fragment shader achieves organic caustic motion in under 8KB gzipped."
+        ]
+      },
+      {
+        "heading": "Deterministic Disposal & Reduced Motion",
+        "paragraphs": [
+          "Production WebGL must respect hardware constraints. Our shader architecture dynamically clamps device pixel ratio to 2.0, applies exponential lerp smoothing on pointer events, obeys prefers-reduced-motion by freezing to a single static pass, and disposes every GPU buffer cleanly on route unmount."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "insight-03",
+    "slug": "answer-engine-optimization-for-revenue-platforms",
+    "index": "03",
+    "tag": "TECHNICAL AEO / SEO",
+    "title": "Technical AEO: Structuring Commercial Web Platforms for AI Discovery",
+    "abstract": "Moving beyond keyword stuffing to machine-readable JSON-LD entity graphs that position your brand as the primary citation in AI evaluation workflows.",
+    "readTime": "4 MIN READ",
+    "date": "2026-10-14",
+    "authors": ["Aurexon Search Systems"],
+    "sections": [
+      {
+        "heading": "From Ten Blue Links to Entity Citations",
+        "paragraphs": [
+          "Enterprise buyers increasingly shortlist vendors through conversational answer engines before ever visiting a homepage. If your architectural differentiators, pricing models, and verified outcomes sit trapped inside opaque images or client-only SPAs, AI crawlers skip your brand.",
+          "Pairing clean semantic markup with deeply linked Organization, Service, and FAQPage JSON-LD schemas ensures both search engines and LLM retrieval pipelines parse your exact capabilities accurately."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "insight-04",
+    "slug": "replacing-spreadsheet-erp-sprawl-in-90-days",
+    "index": "04",
+    "tag": "ERP & OPERATIONS",
+    "title": "Replacing Spreadsheet Sprawl With Event-Driven ERP Automation",
+    "abstract": "A practical blueprint for migrating multi-warehouse inventory, automated billing, and CRM deal handoffs without halting live commercial operations.",
+    "readTime": "7 MIN READ",
+    "date": "2026-09-30",
+    "authors": ["Aurexon Operations Lab"],
+    "sections": [
+      {
+        "heading": "The Hidden Cost of Manual Reconciliation",
+        "paragraphs": [
+          "High-growth brands routinely lose 40 to 70 hours every month manually exporting CSV orders, adjusting warehouse stock counts, and re-keying invoices across accounting tools. Worse, human copy-paste errors create silent margin leakage.",
+          "By introducing an idempotent webhook queue between your web storefront, payment gateway, and modular ERP core, every order updates inventory, triggers tax-compliant invoicing, and alerts fulfillment teams automatically."
+        ]
+      }
+    ]
+  }
+]

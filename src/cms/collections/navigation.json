@@ -1,0 +1,146 @@
+{
+  "brandName": "AUREXON",
+  "brandTagline": "Revenue & Operations Engineering",
+  "primaryCtaLabel": "START A PROJECT",
+  "groups": [
+    {
+      "id": "capabilities",
+      "label": "Capabilities",
+      "description": "Six modular engineering tracks unifying customer acquisition, web conversion, and ERP execution.",
+      "items": [
+        {
+          "id": "nav-acquire",
+          "index": "01",
+          "label": "LinkedIn & B2B Demand Gen",
+          "href": "#capability-acquire",
+          "outcomeSubtitle": "Account-based pipeline capture with deterministic lead scoring.",
+          "badge": "ACQUIRE"
+        },
+        {
+          "id": "nav-amplify",
+          "index": "02",
+          "label": "Instagram & Meta Paid Media",
+          "href": "#capability-amplify",
+          "outcomeSubtitle": "Server-side CAPI attribution and rapid creative sprint testing.",
+          "badge": "AMPLIFY"
+        },
+        {
+          "id": "nav-convert",
+          "index": "03",
+          "label": "Custom Web Engineering",
+          "href": "#capability-convert",
+          "outcomeSubtitle": "99/100 Lighthouse portals, interactive demos, and technical AEO.",
+          "badge": "CONVERT"
+        },
+        {
+          "id": "nav-operate",
+          "index": "04",
+          "label": "ERP Setup & Management",
+          "href": "#capability-operate",
+          "outcomeSubtitle": "Unified inventory, invoicing, and ledger workflows with zero silos.",
+          "badge": "OPERATE"
+        },
+        {
+          "id": "nav-connect",
+          "index": "05",
+          "label": "Ad-to-CRM & ERP Sync",
+          "href": "#capability-connect",
+          "outcomeSubtitle": "Sub-second webhook pipelines routing leads straight into ops.",
+          "badge": "CONNECT"
+        },
+        {
+          "id": "nav-scale",
+          "index": "06",
+          "label": "Dedicated Growth & Tech Ops",
+          "href": "#capability-scale",
+          "outcomeSubtitle": "Fractional revenue engineering squad embedded in your stack.",
+          "badge": "SCALE"
+        }
+      ]
+    },
+    {
+      "id": "solutions",
+      "label": "Solutions",
+      "description": "Pre-architected commercial stacks calibrated for B2B enterprises and high-velocity D2C brands.",
+      "items": [
+        {
+          "id": "sol-b2b",
+          "index": "01",
+          "label": "B2B Enterprise Revenue Stack",
+          "href": "#why-aurexon",
+          "outcomeSubtitle": "LinkedIn ABM + interactive ROI calculator + CRM/ERP deal routing."
+        },
+        {
+          "id": "sol-d2c",
+          "index": "02",
+          "label": "D2C Commerce & ERP Core",
+          "href": "#why-aurexon",
+          "outcomeSubtitle": "Meta CAPI ads + headless storefront + multi-warehouse ERP sync."
+        },
+        {
+          "id": "sol-aeo",
+          "index": "03",
+          "label": "Technical SEO & Answer Engine",
+          "href": "#capability-matrix",
+          "outcomeSubtitle": "Structured JSON-LD knowledge graphs engineered for AI & organic discovery."
+        }
+      ]
+    },
+    {
+      "id": "blueprints",
+      "label": "Case Blueprints",
+      "description": "Audited production architectures showing bottleneck elimination and verifiable revenue outcomes.",
+      "items": [
+        {
+          "id": "bp-1",
+          "index": "01",
+          "label": "Kinetix Industrial Supply",
+          "href": "#case-blueprints",
+          "outcomeSubtitle": "3.8x qualified B2B RFQs routed directly into custom ERP."
+        },
+        {
+          "id": "bp-2",
+          "index": "02",
+          "label": "Verve Botanics D2C",
+          "href": "#case-blueprints",
+          "outcomeSubtitle": "4.2x Meta ROAS with real-time warehouse stock reservation."
+        },
+        {
+          "id": "bp-3",
+          "index": "03",
+          "label": "Strata FinOps Portal",
+          "href": "#case-blueprints",
+          "outcomeSubtitle": "41% demo-to-close lift via interactive architecture sandbox."
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "label": "Process",
+      "description": "Six disciplined engineering milestones from funnel audit to production telemetry.",
+      "items": [
+        {
+          "id": "proc-01",
+          "index": "01",
+          "label": "Funnel & Ops Audit",
+          "href": "#execution-timeline",
+          "outcomeSubtitle": "Trace attribution leaks, CAC drag, and manual ERP handoffs."
+        },
+        {
+          "id": "proc-04",
+          "index": "04",
+          "label": "Full-Stack Web & ERP Build",
+          "href": "#execution-timeline",
+          "outcomeSubtitle": "Parallel sprint delivery across React frontend, webhooks, and ERP."
+        },
+        {
+          "id": "proc-06",
+          "index": "06",
+          "label": "QA, Telemetry & Scale",
+          "href": "#execution-timeline",
+          "outcomeSubtitle": "Continuous conversion testing and automated operational scaling."
+        }
+      ]
+    }
+  ]
+}

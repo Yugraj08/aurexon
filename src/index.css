@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Obsidian & Champagne Gold Palette Tokens */
+  --color-canvas-base: #050506;
+  --color-surface-fold: #0E0C0A;
+  --color-surface-elevated: #14110E;
+
+  --color-gold-primary: #E5C39C;
+  --color-gold-bronze: #B8895A;
+  --color-starlight: #FFF8EE;
+
+  --color-text-primary: #F5F2ED;
+  --color-text-secondary: #9E9890;
+  --color-text-muted: #635E58;
+
+  --border-hairline: rgba(229, 195, 156, 0.14);
+  --border-hairline-active: rgba(229, 195, 156, 0.45);
+
+  /* Client-First Strict rem Fluid Spacing Rhythm */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 8rem;
+
+  /* Layout Constraints */
+  --container-max: 88rem;
+  --container-gutter: clamp(1rem, 3vw, 2.5rem);
+  --navbar-height: 4.5rem;
+
+  /* Surface Elevation & Stacking Tokens */
+  --z-canvas: 0;
+  --z-content: 10;
+  --z-sticky-nav: 50;
+  --z-drawer-backdrop: 90;
+  --z-drawer: 100;
+  --z-tooltip: 110;
+
+  --shadow-elevated: 0 24px 48px -12px rgba(0, 0, 0, 0.75);
+  --shadow-glow-gold: 0 0 36px -10px rgba(229, 195, 156, 0.32);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas-base);
+    color: var(--color-text-primary);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-canvas-base);
+    color: var(--color-text-primary);
+  }
+
+  /* Main headings */
+  h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(44px, 4.5vw, 56px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -1.8px;
+  }
+
+  /* Section headings */
+  h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(28px, 2.8vw, 32px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+  }
+
+  h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  /* Body */
+  p {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  /* Buttons */
+  button {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+}
+
+@layer utilities {
+  .font-display-3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.25rem, 1.5vw + 0.5rem, 1.625rem);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+
+  .font-telemetry {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .container-platform {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--container-gutter);
+  }
+
+  .hairline-frame {
+    border: 1px solid var(--border-hairline);
+  }
+
+  .spotlight-surface {
+    position: relative;
+    background-color: var(--color-surface-fold);
+    border: 1px solid var(--border-hairline);
+    transition: border-color 0.28s ease, background-color 0.28s ease;
+  }
+
+  .spotlight-surface::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      420px circle at var(--mouse-x, -999px) var(--mouse-y, -999px),
+      rgba(229, 195, 156, 0.12),
+      transparent 48%
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .spotlight-surface:hover::before {
+    opacity: 1;
+  }
+
+  .spotlight-surface:hover {
+    border-color: var(--border-hairline-active);
+    background-color: var(--color-surface-elevated);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

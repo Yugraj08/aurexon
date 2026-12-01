@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hub-vadodara",
+    "city": "Vadodara",
+    "country": "India",
+    "regionCode": "IN",
+    "tzLabel": "IST",
+    "timeZone": "Asia/Kolkata",
+    "coordinates": "22.3072° N, 73.1812° E",
+    "status": "Global HQ"
+  },
+  {
+    "id": "hub-dubai",
+    "city": "Dubai",
+    "country": "UAE",
+    "regionCode": "AE",
+    "tzLabel": "GST",
+    "timeZone": "Asia/Dubai",
+    "coordinates": "25.2048° N, 55.2708° E",
+    "status": "Regional Lab"
+  },
+  {
+    "id": "hub-london",
+    "city": "London",
+    "country": "United Kingdom",
+    "regionCode": "UK",
+    "tzLabel": "GMT",
+    "timeZone": "Europe/London",
+    "coordinates": "51.5072° N, 0.1276° W",
+    "status": "Delivery Node"
+  },
+  {
+    "id": "hub-new-york",
+    "city": "New York",
+    "country": "United States",
+    "regionCode": "US",
+    "tzLabel": "EST",
+    "timeZone": "America/New_York",
+    "coordinates": "40.7128° N, 74.0060° W",
+    "status": "Delivery Node"
+  }
+]

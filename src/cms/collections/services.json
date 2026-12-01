@@ -1,0 +1,128 @@
+[
+  {
+    "id": "capability-acquire",
+    "index": "01",
+    "actionVerb": "ACQUIRE",
+    "title": "LinkedIn & B2B Demand Gen",
+    "pillar": "Acquire",
+    "tagline": "Precision outbound and ABM paid distribution wired into CRM deal stages.",
+    "description": "We architect high-intent B2B acquisition engines on LinkedIn targeting verified buying committees. Every impression, form fill, and micro-conversion passes enriched firmographic telemetry directly into your sales pipeline.",
+    "deliverables": [
+      "ICP segmentation & buying-committee ad matrices",
+      "LinkedIn Thought-Leader & Document Ad funnels",
+      "Lead-gen form webhook enrichment & MQL scoring",
+      "Closed-loop pipeline ROAS & CAC payback dashboards"
+    ],
+    "metrics": [
+      { "value": "3.4x", "label": "Pipeline Velocity" },
+      { "value": "-38%", "label": "Qualified CPL" }
+    ],
+    "techStack": ["LinkedIn Campaign Manager", "Clearbit / Apollo API", "Server Webhooks", "GA4 Measurement"],
+    "ctaText": "Scope B2B Demand Engine"
+  },
+  {
+    "id": "capability-amplify",
+    "index": "02",
+    "actionVerb": "AMPLIFY",
+    "title": "Instagram & Meta Ads",
+    "pillar": "Acquire",
+    "tagline": "Server-side CAPI tracking paired with rapid creative testing for D2C velocity.",
+    "description": "Move beyond fragmented pixel reporting. We deploy first-party Meta Conversions API infrastructure backed by systematic creative sprint testing, scaling profitable acquisition across Instagram Reels, Stories, and Advantage+.",
+    "deliverables": [
+      "First-party Meta Conversions API (CAPI) & deduplication",
+      "Weekly modular creative sprint & hook retention testing",
+      "Dynamic product catalog & high-AOV bundle funnels",
+      "Contribution-margin & MER-anchored bid governance"
+    ],
+    "metrics": [
+      { "value": "4.1x", "label": "Blended Meta ROAS" },
+      { "value": "99.4%", "label": "Event Match Quality" }
+    ],
+    "techStack": ["Meta CAPI", "Server-Side GTM", "Dynamic Catalogs", "Cohort Attribution"],
+    "ctaText": "Audit Meta Attribution"
+  },
+  {
+    "id": "capability-convert",
+    "index": "03",
+    "actionVerb": "CONVERT",
+    "title": "Custom Web Engineering",
+    "pillar": "Convert",
+    "tagline": "Sub-second interactive web platforms, portals, and technical SEO/AEO architecture.",
+    "description": "Generic page builders leak paid media spend. We engineer bespoke TypeScript web applications, interactive ROI calculators, and headless commerce storefronts calibrated for 99/100 Core Web Vitals and AI Answer Engine visibility.",
+    "deliverables": [
+      "Custom React + TypeScript + WebGL interactive experiences",
+      "Interactive product sandboxes & diagnostic estimators",
+      "Structured JSON-LD knowledge graphs for SEO & AEO",
+      "Edge-cached deployment achieving <400ms TTFB"
+    ],
+    "metrics": [
+      { "value": "99/100", "label": "Lighthouse Score" },
+      { "value": "+52%", "label": "Conversion Lift" }
+    ],
+    "techStack": ["React 18", "TypeScript", "GSAP / WebGL", "JSON-LD AEO"],
+    "ctaText": "Architect Web Platform"
+  },
+  {
+    "id": "capability-operate",
+    "index": "04",
+    "actionVerb": "OPERATE",
+    "title": "ERP Setup & Management",
+    "pillar": "Operate",
+    "tagline": "Deterministic ERP architecture replacing fragile spreadsheets across ops and finance.",
+    "description": "Growth collapses without operational backbone. We configure, customize, and govern modular ERP systems covering multi-warehouse inventory, automated procurement, GST/VAT invoicing, and real-time P&L visibility.",
+    "deliverables": [
+      "Custom ERP schema design & legacy data migration",
+      "Multi-location inventory, BOM & fulfillment automation",
+      "Role-based approval workflows & automated invoicing",
+      "Executive real-time margin & cashflow telemetry"
+    ],
+    "metrics": [
+      { "value": "45+ hrs", "label": "Monthly Ops Saved" },
+      { "value": "0", "label": "Manual Re-Entry" }
+    ],
+    "techStack": ["Odoo / ERPNext", "PostgreSQL", "Python Workers", "Automated Ledgers"],
+    "ctaText": "Modernize ERP Core"
+  },
+  {
+    "id": "capability-connect",
+    "index": "05",
+    "actionVerb": "CONNECT",
+    "title": "Ad-to-CRM & ERP Sync",
+    "pillar": "Operate",
+    "tagline": "Bi-directional webhook pipelines uniting front-end capture with back-office fulfillment.",
+    "description": "Eliminate the gap between marketing capture and operational delivery. When a prospect books a diagnostic or places an order, idempotent webhook buses validate payloads, score intent, create ERP records, and trigger instant alerts.",
+    "deliverables": [
+      "Idempotent webhook brokers with dead-letter retries",
+      "Bi-directional CRM, ERP & payment gateway sync",
+      "Automated SLA routing to Slack, WhatsApp & email",
+      "Audit-logged data reconciliation across platforms"
+    ],
+    "metrics": [
+      { "value": "100%", "label": "Lead-to-ERP Sync" },
+      { "value": "<240ms", "label": "Webhook Latency" }
+    ],
+    "techStack": ["REST / GraphQL", "Webhook Queues", "HubSpot / Salesforce", "Stripe / Razorpay"],
+    "ctaText": "Design Sync Topology"
+  },
+  {
+    "id": "capability-scale",
+    "index": "06",
+    "actionVerb": "SCALE",
+    "title": "Dedicated Growth & Tech Ops",
+    "pillar": "Operate",
+    "tagline": "Continuous systems engineering and performance marketing governance under one SLA.",
+    "description": "Retain a unified pod of performance strategists, full-stack web engineers, and ERP architects. We run bi-weekly conversion experiments, scale winning ad cohorts, and ship operational automations as your revenue compounds.",
+    "deliverables": [
+      "Bi-weekly CRO, landing page & creative velocity sprints",
+      "Proactive ERP performance tuning & custom modules",
+      "Unified executive telemetry review every 14 days",
+      "Single-SLA accountability across acquisition & ops"
+    ],
+    "metrics": [
+      { "value": "24/7", "label": "Telemetry Uptime" },
+      { "value": "1 Pod", "label": "Zero Handoff Friction" }
+    ],
+    "techStack": ["CI/CD Pipelines", "Sentry Telemetry", "Looker / Metabase", "Dedicated Pod"],
+    "ctaText": "Deploy Embedded Pod"
+  }
+]
